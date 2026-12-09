@@ -3,7 +3,7 @@ print("Task 1: Student Information System")
 name = "Muhammad Abdul Rafay"
 roll_no = "2601049"
 semester = 1
-department = "Artificial Intelligence"
+department = "Computer Science"
 
 print("Name:      ", name)
 print("Roll No:   ", roll_no)
