@@ -3,7 +3,7 @@ console.log("Task 1: Student Information System");
 const name = "Muhammad Abdul Rafay";
 const rollNo = "2601049";
 const semester = 1;
-const department = "Artificial Intelligence";
+const department = "Computer Science";
 
 console.log("Name:      ", name);
 console.log("Roll No:   ", rollNo);
